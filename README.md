@@ -13,36 +13,37 @@
 
 Salut, moi c'est **jstlexium**. Je crée des applications pour les joueurs, sur PC et sur mobile, surtout en **Rust** et en **JavaScript**. Tout est gratuit à télécharger.
 
-## Nos projets
+## <img src="https://raw.githubusercontent.com/jstlexium/project-lab/main/docs/icone-gamarium.png" alt="" width="36" align="center" /> Gamarium
 
-<table>
-<tr>
-<td width="96" align="center"><a href="https://github.com/jstlexium/project-lab"><img src="https://raw.githubusercontent.com/jstlexium/project-lab/main/docs/icone-hub.png" alt="" width="64" /></a></td>
-<td><a href="https://github.com/jstlexium/project-lab"><b>Project Lab</b></a><br />Le hub qui installe, met à jour et lance nos applications.<br /><sub>Windows</sub></td>
-</tr>
-<tr>
-<td width="96" align="center"><a href="https://github.com/jstlexium/track-anything"><img src="https://raw.githubusercontent.com/jstlexium/project-lab/main/docs/icone-track-anything.png" alt="" width="64" /></a></td>
-<td><a href="https://github.com/jstlexium/track-anything"><b>Track Anything</b></a><br />Stats, parties et boutique Valorant et Fortnite, plus les réglages de ton PC.<br /><sub><a href="https://github.com/jstlexium/track-anything/releases/latest/download/TrackAnything-Setup.exe">Windows</a> · <a href="https://github.com/jstlexium/track-anything/releases?q=Android&expanded=true">Android</a> · <a href="https://github.com/jstlexium/track-anything/releases?q=iPhone&expanded=true">iPhone (IPA à signer soi-même)</a></sub></td>
-</tr>
-<tr>
-<td width="96" align="center"><a href="https://github.com/jstlexium/project-lab#gamarium"><img src="https://raw.githubusercontent.com/jstlexium/project-lab/main/docs/icone-gamarium.png" alt="" width="64" /></a></td>
-<td><a href="https://github.com/jstlexium/project-lab#gamarium"><b>Gamarium</b></a><br />Tous tes jeux PC dans un seul launcher : Steam, Epic, Riot, émulateurs et jeux ajoutés à la main.<br /><sub>Windows (via le hub)</sub></td>
-</tr>
-</table>
+Tous tes jeux PC dans un seul launcher : Steam, Epic, Riot, émulateurs et jeux ajoutés à la main.
 
-## En images
+**[Voir Gamarium](https://github.com/jstlexium/gamarium)** · [Télécharger pour Windows, avec le hub](https://github.com/jstlexium/project-lab/releases/latest/download/ProjectLab-Setup.exe)
 
-**Track Anything sur PC** : l'historique de tes parties Valorant.
+<img src="https://raw.githubusercontent.com/jstlexium/gamarium/main/docs/bibliotheque.png" alt="La bibliothèque de Gamarium, avec les affiches des jeux" width="100%" />
 
-<img src="https://raw.githubusercontent.com/jstlexium/track-anything/main/docs/apercu.png" alt="Track Anything sur PC, page Carrière de Valorant avec l'historique des parties" width="100%" />
+<p>
+<img src="https://raw.githubusercontent.com/jstlexium/gamarium/main/docs/jeu.png" alt="La page d'un jeu dans Gamarium" width="49%" />
+<img src="https://raw.githubusercontent.com/jstlexium/gamarium/main/docs/noel.png" alt="La bibliothèque de Gamarium avec le thème Noël" width="49%" />
+</p>
 
-**Track Anything sur mobile** : boutiques, carrière et comptes.
+## <img src="https://raw.githubusercontent.com/jstlexium/project-lab/main/docs/icone-track-anything.png" alt="" width="36" align="center" /> Track Anything
 
-<img src="https://raw.githubusercontent.com/jstlexium/track-anything/main/docs/mobile.png" alt="Track Anything sur mobile : boutique et carrière Valorant, boutique Fortnite, réglages" width="100%" />
+Stats, parties et boutique Valorant et Fortnite, plus les réglages de ton PC.
 
-**Project Lab** : le hub, ouvert sur Gamarium.
+**[Voir Track Anything](https://github.com/jstlexium/track-anything)** · [Windows](https://github.com/jstlexium/track-anything/releases/latest/download/TrackAnything-Setup.exe) · [Android](https://github.com/jstlexium/track-anything/releases?q=Android&expanded=true) · [iPhone (IPA à signer soi-même)](https://github.com/jstlexium/track-anything/releases?q=iPhone&expanded=true)
 
-<img src="https://raw.githubusercontent.com/jstlexium/project-lab/main/docs/hub.png" alt="Le hub Project Lab ouvert sur la page de Gamarium" width="100%" />
+<p>
+<img src="https://raw.githubusercontent.com/jstlexium/track-anything/main/docs/apercu.png" alt="Track Anything sur PC, page Carrière de Valorant avec l'historique des parties" width="49%" />
+<img src="https://raw.githubusercontent.com/jstlexium/track-anything/main/docs/mobile.png" alt="Track Anything sur mobile : boutique et carrière Valorant, boutique Fortnite, réglages" width="49%" />
+</p>
+
+## <img src="https://raw.githubusercontent.com/jstlexium/project-lab/main/docs/icone-hub.png" alt="" width="36" align="center" /> Project Lab
+
+Le hub qui installe, met à jour et lance Gamarium et Track Anything.
+
+**[Voir Project Lab](https://github.com/jstlexium/project-lab)** · [Télécharger pour Windows](https://github.com/jstlexium/project-lab/releases/latest/download/ProjectLab-Setup.exe)
+
+<img src="https://raw.githubusercontent.com/jstlexium/project-lab/main/docs/hub.png" alt="Le hub Project Lab ouvert sur la page de Gamarium" width="70%" />
 
 ## Nous rejoindre
 
