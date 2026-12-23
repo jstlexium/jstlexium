@@ -28,7 +28,7 @@ Tous tes jeux PC dans un seul launcher : Steam, Epic, Riot, émulateurs et jeux 
 
 ## <img src="https://raw.githubusercontent.com/jstlexium/project-lab/main/docs/icone-track-anything.png" alt="" width="36" align="center" /> Track Anything
 
-Stats, parties et boutique Valorant et Fortnite, plus les réglages de ton PC.
+Stats et parties Valorant, Fortnite et Counter-Strike 2, boutiques du jour, et les réglages de ton PC.
 
 **[Voir Track Anything](https://github.com/jstlexium/track-anything)** · [Windows](https://github.com/jstlexium/track-anything/releases/latest/download/TrackAnything-Setup.exe) · [Android](https://github.com/jstlexium/track-anything/releases?q=Android&expanded=true) · [iPhone (IPA à signer soi-même)](https://github.com/jstlexium/track-anything/releases?q=iPhone&expanded=true)
 
